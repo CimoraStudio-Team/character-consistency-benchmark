@@ -1,0 +1,13 @@
+character_id,reference_anchor,scene_id,variation,expected_identity_anchors,status
+char-01,Aria-blue-braid,scene-01,neutral portrait,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-02,running in rain,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-03,three-quarter surprise,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-04,night interior,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-05,windy rooftop,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-06,close-up whisper,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-07,formal costume,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-08,back view turn,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-09,low-angle resolve,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-10,soft daylight,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-11,holding prop,blue braid and silver star clip,unmeasured
+char-01,Aria-blue-braid,scene-12,group composition,blue braid and silver star clip,unmeasured
