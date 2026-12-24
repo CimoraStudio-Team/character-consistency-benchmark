@@ -1,13 +1,61 @@
-character_id,reference_anchor,scene_id,variation,expected_identity_anchors,status
-char-01,Aria-blue-braid,scene-01,neutral portrait,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-02,running in rain,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-03,three-quarter surprise,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-04,night interior,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-05,windy rooftop,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-06,close-up whisper,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-07,formal costume,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-08,back view turn,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-09,low-angle resolve,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-10,soft daylight,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-11,holding prop,blue braid and silver star clip,unmeasured
-char-01,Aria-blue-braid,scene-12,group composition,blue braid and silver star clip,unmeasured
+character_id,scene_id,anchors,variation,status
+char-01,scene-01,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,front neutral stance,unmeasured
+char-01,scene-02,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,run right through rain,unmeasured
+char-01,scene-03,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,three-quarter startled turn,unmeasured
+char-01,scene-04,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,read under tungsten light,unmeasured
+char-01,scene-05,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,brace into rooftop wind,unmeasured
+char-01,scene-06,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,lean forward to whisper,unmeasured
+char-01,scene-07,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,open formal cape over base outfit,unmeasured
+char-01,scene-08,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,turn from rear to face viewer,unmeasured
+char-01,scene-09,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,low angle fists raised,unmeasured
+char-01,scene-10,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,side-lit at dawn,unmeasured
+char-01,scene-11,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,carry a glass box below waist,unmeasured
+char-01,scene-12,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,stand left beside a gray mannequin,unmeasured
+char-02,scene-01,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,front neutral stance,unmeasured
+char-02,scene-02,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,run right through rain,unmeasured
+char-02,scene-03,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,three-quarter startled turn,unmeasured
+char-02,scene-04,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,read under tungsten light,unmeasured
+char-02,scene-05,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,brace into rooftop wind,unmeasured
+char-02,scene-06,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,lean forward to whisper,unmeasured
+char-02,scene-07,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,open formal cape over base outfit,unmeasured
+char-02,scene-08,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,turn from rear to face viewer,unmeasured
+char-02,scene-09,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,low angle fists raised,unmeasured
+char-02,scene-10,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,side-lit at dawn,unmeasured
+char-02,scene-11,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,carry a glass box below waist,unmeasured
+char-02,scene-12,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,stand left beside a gray mannequin,unmeasured
+char-03,scene-01,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,front neutral stance,unmeasured
+char-03,scene-02,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,run right through rain,unmeasured
+char-03,scene-03,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,three-quarter startled turn,unmeasured
+char-03,scene-04,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,read under tungsten light,unmeasured
+char-03,scene-05,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,brace into rooftop wind,unmeasured
+char-03,scene-06,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,lean forward to whisper,unmeasured
+char-03,scene-07,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,open formal cape over base outfit,unmeasured
+char-03,scene-08,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,turn from rear to face viewer,unmeasured
+char-03,scene-09,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,low angle fists raised,unmeasured
+char-03,scene-10,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,side-lit at dawn,unmeasured
+char-03,scene-11,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,carry a glass box below waist,unmeasured
+char-03,scene-12,Nilo square jaw gray eyes black buzz cut brass ear cuff broad build olive apron,stand left beside a gray mannequin,unmeasured
+char-04,scene-01,Mira heart face brown eyes white bob red headband petite plum coat,front neutral stance,unmeasured
+char-04,scene-02,Mira heart face brown eyes white bob red headband petite plum coat,run right through rain,unmeasured
+char-04,scene-03,Mira heart face brown eyes white bob red headband petite plum coat,three-quarter startled turn,unmeasured
+char-04,scene-04,Mira heart face brown eyes white bob red headband petite plum coat,read under tungsten light,unmeasured
+char-04,scene-05,Mira heart face brown eyes white bob red headband petite plum coat,brace into rooftop wind,unmeasured
+char-04,scene-06,Mira heart face brown eyes white bob red headband petite plum coat,lean forward to whisper,unmeasured
+char-04,scene-07,Mira heart face brown eyes white bob red headband petite plum coat,open formal cape over base outfit,unmeasured
+char-04,scene-08,Mira heart face brown eyes white bob red headband petite plum coat,turn from rear to face viewer,unmeasured
+char-04,scene-09,Mira heart face brown eyes white bob red headband petite plum coat,low angle fists raised,unmeasured
+char-04,scene-10,Mira heart face brown eyes white bob red headband petite plum coat,side-lit at dawn,unmeasured
+char-04,scene-11,Mira heart face brown eyes white bob red headband petite plum coat,carry a glass box below waist,unmeasured
+char-04,scene-12,Mira heart face brown eyes white bob red headband petite plum coat,stand left beside a gray mannequin,unmeasured
+char-05,scene-01,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,front neutral stance,unmeasured
+char-05,scene-02,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,run right through rain,unmeasured
+char-05,scene-03,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,three-quarter startled turn,unmeasured
+char-05,scene-04,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,read under tungsten light,unmeasured
+char-05,scene-05,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,brace into rooftop wind,unmeasured
+char-05,scene-06,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,lean forward to whisper,unmeasured
+char-05,scene-07,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,open formal cape over base outfit,unmeasured
+char-05,scene-08,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,turn from rear to face viewer,unmeasured
+char-05,scene-09,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,low angle fists raised,unmeasured
+char-05,scene-10,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,side-lit at dawn,unmeasured
+char-05,scene-11,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,carry a glass box below waist,unmeasured
+char-05,scene-12,Kori long face blue eyes violet topknot gold glasses lanky teal tunic,stand left beside a gray mannequin,unmeasured
