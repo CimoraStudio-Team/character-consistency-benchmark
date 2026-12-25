@@ -4,7 +4,17 @@ A reusable method for testing whether a character remains recognizable across po
 
 ## Scope
 
-This repository provides test design, annotation fields, and a scoring sheet. It does not claim model performance. No scores are reported until a run includes the model or workflow version, prompts, seeds where available, source images, and reviewer notes.
+## Aria pilot · 2026-12-25
+
+![Aria scenes in row order](aria-grid.jpg)
+
+[Reference sheet](aria-ref.png) · [Exact prompts, scores and image filenames](score-sheet.csv)
+
+CimoraStudio-Team tested its own reference drawing tool with GPT Image 2 at 1K, low quality, 2:3. Each request used the same sheet. Seeds and backend revision were unavailable. The sheet repeats a profile, so this pilot does not cover both sides reliably.
+
+Codex visually scored 12/60 tasks (20%). Mean 11.75/12, median 12. Nine images scored 12. In [01](aria-01.png) and [08](aria-08.png) a short second strand resembles another braid. In [02](aria-02.png) the star changes sides relative to the front view. Each ambiguity cost one point. No independent review was performed.
+
+Scene 08 timed out and remained unresolved after a status check. The one retry shows a frontal stance without a clear turn. Identity scores exclude action accuracy. The other eleven images are first outputs. The remaining 48 tasks are unmeasured.
 
 ## Test task
 
@@ -44,4 +54,4 @@ Score visible contradictions as 0, minor drift as 1 and a match as 2. Mark hidde
 
 ## 中文指南
 
-每人固定五视图，逐行拼接角色和场景。六项均可见才合计，满分 12。遮挡填 NA，失败保留原图和参数。60 项均未实测。
+每人固定五视图，逐行拼接角色和场景。六项均可见才合计，满分 12。遮挡填 NA，失败保留原图和参数。Aria 已测 12/60，均分 11.75，中位数 12。01 和 08 疑似多出短辫，02 星夹换侧。08 首次超时，重试一次只见正面站姿，未体现回身。动作不计入身份分。母图侧面重复，结果仅为团队自测，未经独立复核。

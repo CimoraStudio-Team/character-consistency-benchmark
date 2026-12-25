@@ -1,16 +1,16 @@
 character_id,scene_id,anchors,variation,status
-char-01,scene-01,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,front neutral stance,unmeasured
-char-01,scene-02,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,run right through rain,unmeasured
-char-01,scene-03,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,three-quarter startled turn,unmeasured
-char-01,scene-04,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,read under tungsten light,unmeasured
-char-01,scene-05,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,brace into rooftop wind,unmeasured
-char-01,scene-06,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,lean forward to whisper,unmeasured
-char-01,scene-07,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,open formal cape over base outfit,unmeasured
-char-01,scene-08,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,turn from rear to face viewer,unmeasured
-char-01,scene-09,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,low angle fists raised,unmeasured
-char-01,scene-10,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,side-lit at dawn,unmeasured
-char-01,scene-11,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,carry a glass box below waist,unmeasured
-char-01,scene-12,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,stand left beside a gray mannequin,unmeasured
+char-01,scene-01,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,front neutral stance,measured
+char-01,scene-02,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,run right through rain,measured
+char-01,scene-03,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,three-quarter startled turn,measured
+char-01,scene-04,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,read under tungsten light,measured
+char-01,scene-05,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,brace into rooftop wind,measured
+char-01,scene-06,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,lean forward to whisper,measured
+char-01,scene-07,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,open formal cape over base outfit,measured
+char-01,scene-08,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,turn from rear to face viewer,measured
+char-01,scene-09,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,low angle fists raised,measured
+char-01,scene-10,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,side-lit at dawn,measured
+char-01,scene-11,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,carry a glass box below waist,measured
+char-01,scene-12,Aria oval face amber eyes blue braid silver star clip tall lean navy vest,stand left beside a gray mannequin,measured
 char-02,scene-01,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,front neutral stance,unmeasured
 char-02,scene-02,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,run right through rain,unmeasured
 char-02,scene-03,Tavi round face green eyes copper curls jade studs short stocky cream jumpsuit,three-quarter startled turn,unmeasured
