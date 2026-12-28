@@ -2,6 +2,22 @@
 
 A reusable method for testing whether a character remains recognizable across poses, expressions, costumes, lighting, and scene context.
 
+## December 28, 2026 · [中文指南](#中文指南)
+
+36/60 scenes measured. Mean 11.83/12, median 12 across complete rows. Nilo and Tavi remain unmeasured.
+
+| Character | Reference | Mean | Median | Review notes |
+|---|---|---:|---:|---|
+| Kori | [Sheet](kori-ref.png) | 11.92 | 12 | Gold rims are difficult to distinguish in warm light in 04. |
+| Mira | [Sheet](mira-ref.png) | 11.83 | 12 | The coat flares in 03 and 05. Motion may explain the difference. |
+
+![Kori in scene order](kori-grid.jpg)
+![Mira in scene order](mira-grid.jpg)
+
+The same rear-turn prompt produced a visible turn for [Kori](kori-08.png) and a frontal pose for [Mira](mira-08.png). Identity scores alone miss this difference. Mira 05 failed before returning an image and was retried once. All other new scenes used first outputs.
+
+The team used CimoraStudio GPT Image 2 at 1K low quality with 2:1 reference sheets and 2:3 scene outputs. Codex reviewed contact sheets against reference previews. Fine eye and frame details are uncertain at this scale. No independent review. See [scene prompts and notes](score-sheet.csv).
+
 ## Scope
 
 ## Aria pilot · 2026-12-25
@@ -14,7 +30,7 @@ CimoraStudio-Team tested its own reference drawing tool with GPT Image 2 at 1K, 
 
 Codex visually scored 12/60 tasks (20%). Mean 11.75/12, median 12. Nine images scored 12. In [01](aria-01.png) and [08](aria-08.png) a short second strand resembles another braid. In [02](aria-02.png) the star changes sides relative to the front view. Each ambiguity cost one point. No independent review was performed.
 
-Scene 08 timed out and remained unresolved after a status check. The one retry shows a frontal stance without a clear turn. Identity scores exclude action accuracy. The other eleven images are first outputs. The remaining 48 tasks are unmeasured.
+Scene 08 timed out and remained unresolved after a status check. The one retry shows a frontal stance without a clear turn. Identity scores exclude action accuracy. The other eleven images are first outputs. At that time 48 tasks remained.
 
 ## Test task
 
@@ -53,5 +69,7 @@ Freeze front, rear, left, right and three-quarter references in neutral light. U
 Score visible contradictions as 0, minor drift as 1 and a match as 2. Mark hidden traits NA and leave that total blank. Sum six numeric scores only. Report complete counts out of 60 alongside statistics. Never compare directly with the earlier ten-point scale.
 
 ## 中文指南
+
+12 月 28 日累计实测 36/60，均分 11.83。Kori 暖光下眼镜边框不明显，Mira 两次衣摆外扩，05 生成失败后重试一次。08 回身只有 Kori 明确完成。缩略图目视评分有局限，未独立复核。
 
 每人固定五视图，逐行拼接角色和场景。六项均可见才合计，满分 12。遮挡填 NA，失败保留原图和参数。Aria 已测 12/60，均分 11.75，中位数 12。01 和 08 疑似多出短辫，02 星夹换侧。08 首次超时，重试一次只见正面站姿，未体现回身。动作不计入身份分。母图侧面重复，结果仅为团队自测，未经独立复核。
