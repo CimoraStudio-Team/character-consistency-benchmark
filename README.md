@@ -4,7 +4,17 @@ A reusable method for testing whether a character remains recognizable across po
 
 ## December 28, 2026 · [中文指南](#中文指南)
 
-36/60 scenes measured. Mean 11.83/12, median 12 across complete rows. Nilo and Tavi remain unmeasured.
+All 60 scenes scored. Mean 11.78/12, median 12. Single-reviewer identity scores do not establish action accuracy. Only Kori clearly turned in scene 08.
+
+| Character | Reference | Mean | Median | Review notes |
+|---|---|---:|---:|---|
+| Tavi | [Sheet](tavi-ref.png) | 12 | 12 | Jade studs remain visible. Scene 08 misses the turn. |
+| Nilo | [Sheet](nilo-ref.png) | 11.42 | 11.5 | Cuff indistinct in 01, 02, 03, 08 and 12, absent on visible ear in 06. |
+
+![Tavi scenes](tavi-grid.jpg)
+![Nilo scenes](nilo-grid.jpg)
+
+Same settings as Kori and Mira. Ear details checked on crops. Tavi 01 required two retries and 09 one after unresolved requests. Nilo 10 failed once before success. This revision corrects earlier CSV identifiers for Mira (04) and Kori (05) without changing their scores.
 
 | Character | Reference | Mean | Median | Review notes |
 |---|---|---:|---:|---|
@@ -70,6 +80,6 @@ Score visible contradictions as 0, minor drift as 1 and a match as 2. Mark hidde
 
 ## 中文指南
 
-12 月 28 日累计实测 36/60，均分 11.83。Kori 暖光下眼镜边框不明显，Mira 两次衣摆外扩，05 生成失败后重试一次。08 回身只有 Kori 明确完成。缩略图目视评分有局限，未独立复核。
+12 月 28 日累计实测 60/60，均分 11.78，中位数 12。Tavi 01、09 分别重试两次和一次，Nilo 10 重试一次。已修正 Mira 和 Kori 编号，原分数保留。Kori 暖光下眼镜边框不明显，Mira 两次衣摆外扩，05 生成失败后重试一次。08 回身只有 Kori 明确完成。缩略图目视评分有局限，未独立复核。
 
 每人固定五视图，逐行拼接角色和场景。六项均可见才合计，满分 12。遮挡填 NA，失败保留原图和参数。Aria 已测 12/60，均分 11.75，中位数 12。01 和 08 疑似多出短辫，02 星夹换侧。08 首次超时，重试一次只见正面站姿，未体现回身。动作不计入身份分。母图侧面重复，结果仅为团队自测，未经独立复核。
