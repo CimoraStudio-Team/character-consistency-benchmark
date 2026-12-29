@@ -1,5 +1,7 @@
 # Character Consistency Benchmark
 
+**Free browser tools · 免登录** — [Assemble a contact sheet](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [Compare two images and export manual scores](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html). Your images stay on your device.
+
 [Read the 60-image analysis](REPORT.md) · [Explore the tested workspace](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=character-consistency-benchmark) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
 
 A reusable method for testing whether a character remains recognizable across poses, expressions, costumes, lighting, and scene context.
