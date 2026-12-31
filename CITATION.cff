@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this version when using these materials."
+title: "Character Consistency Benchmark"
+authors:
+  - name: "CimoraStudio-Team"
+version: "1.0.0"
+date-released: 2026-12-31
+repository-code: "https://github.com/CimoraStudio-Team/character-consistency-benchmark"

@@ -1,5 +1,18 @@
 # Character Consistency Benchmark
 
+![Scene 08 character studies](cover.jpg)
+
+## Repeat a blind review
+
+1. Copy [the task matrix](task-matrix.csv). Pick scene 08 for all five characters. Hide the published scores and randomize the image order.
+2. Compare each drawing to its own reference. Score six traits separately. Leave obscured traits blank and report the visible denominator.
+3. Record whether the back is visible and the head turns toward the viewer. Keep these answers outside the identity score.
+4. Compare with [the original review](REPORT.md). Kori looks back. Mira faces forward despite a perfect identity score. Record disagreements before resolving them.
+
+One AI reviewer assessed the published run. Five scenes had retries. Record your first attempts and retries separately. The original sample cannot rank models.
+
+中文 · 先遮住已有分数，独立复评第 08 场。把回身动作与外观分开记录，遮挡项留空。
+
 **Free browser tools · 免登录** — [Assemble a contact sheet](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [Compare two images and export manual scores](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html). Your images stay on your device.
 
 [Read the 60-image analysis](REPORT.md) · [Explore the tested workspace](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=character-consistency-benchmark) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
@@ -87,3 +100,5 @@ Score visible contradictions as 0, minor drift as 1 and a match as 2. Mark hidde
 12 月 28 日累计实测 60/60，均分 11.78，中位数 12。Tavi 01、09 分别重试两次和一次，Nilo 10 重试一次。已修正 Mira 和 Kori 编号，原分数保留。Kori 暖光下眼镜边框不明显，Mira 两次衣摆外扩，05 生成失败后重试一次。08 回身只有 Kori 明确完成。缩略图目视评分有局限，未独立复核。
 
 每人固定五视图，逐行拼接角色和场景。六项均可见才合计，满分 12。遮挡填 NA，失败保留原图和参数。Aria 已测 12/60，均分 11.75，中位数 12。01 和 08 疑似多出短辫，02 星夹换侧。08 首次超时，重试一次只见正面站姿，未体现回身。动作不计入身份分。母图侧面重复，结果仅为团队自测，未经独立复核。
+
+[Contribute](CONTRIBUTING.md) · [Terms](LICENSE.md) · [Changes](CHANGELOG.md)
